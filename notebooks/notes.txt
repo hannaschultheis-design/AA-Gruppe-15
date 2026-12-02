@@ -1,0 +1,2 @@
+- Station ids nochmal anschauen (Auffälligkeiten in Data expolratiob)
+- Lücke zwischen zwei monaten -> Lücke schließen (Daten aus ACN Datensatz)
