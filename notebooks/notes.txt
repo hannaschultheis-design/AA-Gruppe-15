@@ -1,2 +1,7 @@
 - Station ids nochmal anschauen (Auffälligkeiten in Data expolratiob)
 - Lücke zwischen zwei monaten -> Lücke schließen (Daten aus ACN Datensatz)
+- Fehler in Side ID? Am Anfang
+- requestedDeparture hinzufügen aus User Input und beschreibt 
+- Outlier
+- Minutes available und requested requestedDeparture
+- wetter daten
