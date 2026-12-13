@@ -1,7 +1,13 @@
-- Station ids nochmal anschauen (Auffälligkeiten in Data expolratiob)
+1. paper anschauen und lücken und station ids am Anfang anschauen  -> Hannah
+-> sonst ersten drei monate raus scmeißen 
+-> lücke mit daten aus dem internet füllen
+2. requestedDeparture und Minutes available untersuchen -> Annika
+3. wetterdaten in den charging set ziehen -> Marlena
+4. Outlier -> jeder für seine Aufgabe 
+
+
+- Station ids nochmal anschauen (Auffälligkeiten in Data expolration)
 - Lücke zwischen zwei monaten -> Lücke schließen (Daten aus ACN Datensatz)
-- Fehler in Side ID? Am Anfang
-- requestedDeparture hinzufügen aus User Input und beschreibt 
+- requestedDeparture hinzufügen aus User Input und beschreibt -> Minutes available und requested requestedDeparture
 - Outlier
-- Minutes available und requested requestedDeparture
 - wetter daten
