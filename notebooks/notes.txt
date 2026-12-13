@@ -2,7 +2,7 @@
 -> sonst ersten drei monate raus scmeißen 
 -> lücke mit daten aus dem internet füllen
 2. requestedDeparture und Minutes available untersuchen -> Annika
-3. wetterdaten in den charging set ziehen -> Marlena
+3. wetterdaten in den charging set ziehen -> Malena
 4. Outlier -> jeder für seine Aufgabe 
 
 
